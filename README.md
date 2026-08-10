@@ -10,7 +10,7 @@
 <br/>
 
 <!-- Animated Cyber Typing Headline (Non-Clickable) -->
-<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=850&lines=ITSM+%26+ServiceNow+Specialist+%7C+2%2B+Years+%40+Accenture;Architect+of+ResolveX+%E2%80%93+Enterprise+Service+Management+Platform;Founder+%26+Lead+Architect+of+VILXON+Suite;Microsoft+Certified%3A+Azure+DB+Admin+(DP-300)+%26+AZ-900;969%2B+Production+Incidents+%26+Service+Requests+Resolved" alt="Typing Headline" />
+<img src="https://readme-typing-svg.demolab.com?font=Outfit&weight=800&size=20&pause=1000&color=00F2FE&center=true&vCenter=true&width=850&lines=ITSM+%26+ServiceNow+Specialist+%7C+2%2B+Years+%40+Accenture;Architect+of+ResolveX+%E2%80%93+Enterprise+Service+Management+Platform;Founder+%26+Lead+Architect+of+VILXON+Suite;Microsoft+Certified%3A+Azure+DB+Admin+(DP-300)+%26+AZ-900" alt="Typing Headline" />
 
 <br/><br/>
 
@@ -71,9 +71,9 @@
 ```yaml
 Candidate      : Vishnu Sai Neelam
 Official Title : Packaged App Development Associate @ Accenture (Apr 2024 – May 2026)
-Specialization : ServiceNow / ITSM | Technical Application Support | L2/L3 Operations
+Specialization : ServiceNow / ITSM | Incident & Problem Management | Technical Application Support
 Certifications : Microsoft Certified: Azure Database Administrator (DP-300)
                  Microsoft Certified: Azure Fundamentals (AZ-900)
-Core Focus     : Incident/Problem/Change Management, CMDB, REST APIs, SQL Diagnostics
+Core Focus    : Incident/Problem Management, RCA, ServiceNow ITSM, Change Management, CMDB, SLA Operations
 Flagship Tech  : ResolveX (Enterprise Service Management) & VILXON Engine
 Location       : India (Remote Ready)
