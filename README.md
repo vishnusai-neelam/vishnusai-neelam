@@ -116,8 +116,8 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
 
 <table>
   <tr>
-    <td align="center" width="112"><img src="./assets/openai-2025.png" width="42" height="42" alt="OpenAI 2025 Blossom logo"/><br/><sub><b>OpenAI</b></sub></td>
-    <td align="center" width="112"><img src="./assets/gemini-2025.png" width="42" height="42" alt="Google Gemini 2025 logo"/><br/><sub><b>Gemini</b></sub></td>
+    <td align="center" width="112"><img src="./openai-2025.png" width="42" height="42" alt="OpenAI 2025 Blossom logo"/><br/><sub><b>OpenAI</b></sub></td>
+    <td align="center" width="112"><img src="./gemini-2025.png" width="42" height="42" alt="Google Gemini 2025 logo"/><br/><sub><b>Gemini</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/anthropic/D4A27F" width="42" height="42" alt="Anthropic"/><br/><sub><b>Anthropic</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="42" height="42" alt="GitHub Copilot"/><br/><sub><b>Copilot</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="42" height="42" alt="Ollama"/><br/><sub><b>Ollama</b></sub></td>
@@ -152,7 +152,7 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
       <a href="https://vilxon.com/enterprise">Explore ResolveX ↗</a>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://vilxon.com"><img src="./assets/vilxon-mark.webp" width="88" height="72" alt="VILXON logo" /></a></p>
+      <p align="center"><a href="https://vilxon.com"><img src="./vilxon-mark.webp" width="88" height="72" alt="VILXON logo" /></a></p>
       <h3>02 · VILXON</h3>
       <strong>Technology ecosystem & product architecture</strong>
       <p>A connected product ecosystem spanning developer utilities, API and webhook diagnostics, QR design, workflow automation, forms and templates, and filmmaking pre-production tools.</p>
@@ -173,7 +173,7 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://vilxon.com/yt-autopilot"><img src="./assets/yt-autopilot-product.webp" width="320" alt="YT-Autopilot for Windows Desktops — VILXON product page" /></a></p>
+      <p align="center"><a href="https://vilxon.com/yt-autopilot"><img src="./yt-autopilot-product.webp" width="320" alt="YT-Autopilot for Windows Desktops — VILXON product page" /></a></p>
       <h3>03 · YT-Autopilot</h3>
       <strong>Automated video production & publishing pipeline</strong>
       <p>An automation system connecting topic discovery, research, script generation, narration, captioning, rendering, quality control and YouTube publishing.</p>
