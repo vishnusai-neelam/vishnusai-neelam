@@ -133,7 +133,7 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · Resolve <img src="./assets/vilxon-inline.png" width="18" height="18" alt="X" align="middle" /></h3>
+      <h3>01 · <img src="./assets/resolvex-wordmark.png" height="24" alt="ResolveX" align="middle" /></h3>
       <strong>Enterprise workflow & operations platform</strong>
       <p>A multi-tenant full-stack platform bringing configurable workflows, forms, approvals, service lifecycles, APIs, automation and operational visibility into one application.</p>
       <p>
@@ -152,7 +152,7 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
       <a href="https://vilxon.com/enterprise">Explore ResolveX ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · VIL <img src="./assets/vilxon-inline.png" width="18" height="18" alt="X" align="middle" /> ON</h3>
+      <h3>02 · <img src="./assets/vilxon-wordmark.png" height="24" alt="VILXON" align="middle" /></h3>
       <strong>Technology ecosystem & product architecture</strong>
       <p>A connected product ecosystem spanning developer utilities, API and webhook diagnostics, QR design, workflow automation, forms and templates, and filmmaking pre-production tools.</p>
       <p>
