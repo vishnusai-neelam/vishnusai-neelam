@@ -1,29 +1,23 @@
-<div align="center"><!-- Hero: one broad engineering identity, not a single-framework label. -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=VISHNU%20SAI%20NEELAM&fontSize=42&fontColor=FFFFFF&fontAlignY=37&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20PRODUCT%20ENGINEERING&descSize=15&descAlignY=61&color=0:07111F,45:123C69,100:6D28D9" width="100%" alt="Vishnu Sai Neelam — Software Engineer and Full-Stack Product Engineer" /><h2>Building products from interface to infrastructure.</h2><p>
-  <strong>Frontend Engineering</strong>&nbsp; · &nbsp;
-  <strong>Backend & APIs</strong>&nbsp; · &nbsp;
-  <strong>Data & Security</strong>&nbsp; · &nbsp;
-  <strong>Cloud & Automation</strong>
-</p><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&height=35&lines=React+%2B+JavaScript+interfaces+with+real+product+depth;Node.js+%2B+API+engineering+%2B+PostgreSQL+data+systems;Multi-tenant+architecture%2C+security+and+workflow+orchestration;Cloud+edge+integrations%2C+automation+and+reliable+delivery" alt="Engineering focus" />
-<a href="https://github.com/vishnusai-neelam">
-  <img src="https://img.shields.io/badge/GitHub-vishnusai--neelam-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
-<a href="https://vilxon.com">
-  <img src="https://img.shields.io/badge/Portfolio-VILXON-5B4BDB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="VILXON portfolio" />
-</a>
-<a href="mailto:vishnusaineelam11@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Contact-0A7EA4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a></div>About
-I'm Vishnu Sai Neelam, a software engineering and product-development enthusiast focused on building complete web applications—not just isolated UI screens.
+<div align="center"><a href="https://vilxon.com"><img src="./assets/profile-banner.png" width="100%" alt="Vishnu Sai Neelam — Software Engineer and Full-Stack Product Engineer" /></a>
+<p>
+  <a href="https://github.com/vishnusai-neelam"><img src="https://img.shields.io/badge/GitHub-vishnusai--neelam-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub profile" /></a>
+  <a href="https://vilxon.com"><img src="https://img.shields.io/badge/Portfolio-VILXON-5B4BDB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="VILXON portfolio" /></a>
+  <a href="https://vilxon.com/yt-autopilot"><img src="https://img.shields.io/badge/Product-YT--Autopilot-6D28D9?style=for-the-badge&logo=youtube&logoColor=white" alt="YT-Autopilot product" /></a>
+  <a href="mailto:vishnusaineelam11@gmail.com"><img src="https://img.shields.io/badge/Email-Contact-0A7EA4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
+</p><h3>Building useful software from the interface to the infrastructure.</h3><p>
+  <strong>Frontend systems</strong> &nbsp;·&nbsp;
+  <strong>Backend APIs</strong> &nbsp;·&nbsp;
+  <strong>Data & security</strong> &nbsp;·&nbsp;
+  <strong>Cloud & automation</strong>
+</p></div>About
+I'm Vishnu Sai Neelam, a software engineer focused on full-stack application development and product engineering. I like working across the complete application lifecycle: shaping a clear React experience, connecting it to reliable APIs, modelling data, enforcing access boundaries, and making the whole system testable and maintainable.
 
-My work moves across the product stack: React interfaces, JavaScript application logic, Node.js services, REST APIs, PostgreSQL data models, authentication and access controls, cloud-edge integrations, automated workflows, and release verification. I enjoy understanding how the pieces fit together and turning that understanding into maintainable, usable software.
-- Product engineering: Build and evolve full-stack applications from interface to data layer.
-- Frontend: Create responsive, component-driven experiences with React, JavaScript, Vite and Tailwind CSS.
-- Backend & integration: Connect applications through Node.js, Express, Hono, REST APIs, webhooks and OAuth 2.0.
-- Data & security: Work with PostgreSQL, Supabase, Redis, JSONB, JWT, RBAC/ABAC and Row-Level Security.
-- Automation & delivery: Build workflow automation, test integrations, and validate changes with Playwright, Docker and GitHub Actions.
+My hands-on work spans React, JavaScript, HTML, CSS, Vite, Node.js, Express, Python automation, PostgreSQL, Supabase, Redis, REST APIs, webhooks, OAuth 2.0, Cloudflare, Docker, Playwright and GitHub Actions. The projects below show how I apply those technologies to products rather than listing tools in isolation.
+- Frontend: responsive React applications, reusable components, routing, forms, validation and practical interaction design.
+- Backend & integration: Node.js services, REST endpoints, OAuth 2.0, webhooks, request validation and error handling.
+- Data & security: relational data models, SQL, JSONB, migrations, JWT, RBAC/ABAC, tenant isolation and Row-Level Security.
+- Automation & delivery: workflow orchestration, local-model integrations, browser automation, regression checks and repeatable release validation.
 Technology stack
-The logo grid uses consistent 44px icon boxes and fixed-width table cells so the marks stay aligned in GitHub's README renderer. Logos are sourced from Devicon and Simple Icons; product names and trademarks belong to their respective owners.
 Frontend & application development
 <table>
   <tr>
@@ -32,9 +26,9 @@ Frontend & application development
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/javascript/javascript-original.svg" width="42" height="42" alt="JavaScript"/><br/><sub><b>JavaScript</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/react/react-original.svg" width="42" height="42" alt="React"/><br/><sub><b>React</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite"/><br/><sub><b>Vite</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub></td>
+    <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS"/><br/><sub><b>Tailwind</b></sub></td>
   </tr>
-</table>Also: React Router · reusable components · responsive layouts · form validation · client-side routing · stateful UI patterns.
+</table>Also: React Router · component architecture · responsive layouts · form state and validation · client-side routing · reusable UI patterns.
 Backend, APIs & integration
 <table>
   <tr>
@@ -43,24 +37,16 @@ Backend, APIs & integration
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/hono/E36002" width="42" height="42" alt="Hono"/><br/><sub><b>Hono</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" width="42" height="42" alt="Python"/><br/><sub><b>Python</b></sub></td>
   </tr>
-</table>Also: REST APIs · Webhooks · OAuth 2.0 · JSON / JSONB · request validation · error handling · integration workflows.
-Databases & data engineering
+</table>Also: REST APIs · webhooks · OAuth 2.0 · JSON / JSONB · endpoint contracts · request validation · error handling · integration workflows.
+Databases & data architecture
 <table>
   <tr>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" width="42" height="42" alt="Supabase"/><br/><sub><b>Supabase</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/redis/redis-original.svg" width="42" height="42" alt="Redis"/><br/><sub><b>Redis</b></sub></td>
   </tr>
-</table>Also: SQL · relational schema design · JSONB modelling · versioned migrations · query design · Row-Level Security.
-Security & application architecture
-<p>
-  <img src="https://img.shields.io/badge/JWT-Authentication-111827?style=flat-square" alt="JWT" />
-  <img src="https://img.shields.io/badge/RBAC-Role--based%20access-1D4ED8?style=flat-square" alt="RBAC" />
-  <img src="https://img.shields.io/badge/ABAC-Attribute--based%20access-4338CA?style=flat-square" alt="ABAC" />
-  <img src="https://img.shields.io/badge/RLS-Row--Level%20Security-0F766E?style=flat-square" alt="Row Level Security" />
-  <img src="https://img.shields.io/badge/Multi--tenant-Isolation-6D28D9?style=flat-square" alt="Multi-tenant isolation" />
-  <img src="https://img.shields.io/badge/AES--256--GCM-Data%20protection-334155?style=flat-square" alt="AES-256-GCM" />
-</p>Cloud, DevOps & quality engineering
+</table>Also: relational modelling · SQL queries · JSONB · versioned migrations · indexes · tenant-aware data access · PostgreSQL Row-Level Security.
+Cloud, DevOps & quality engineering
 <table>
   <tr>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/cloudflare/F38020" width="42" height="42" alt="Cloudflare"/><br/><sub><b>Cloudflare</b></sub></td>
@@ -70,117 +56,102 @@ Security & application architecture
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" width="42" height="42" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/helm/FFFFFF" width="42" height="42" alt="Helm"/><br/><sub><b>Helm</b></sub></td>
   </tr>
-</table>Also: Cloudflare Workers · Pages · R2 · Queues · Playwright · browser automation · API validation · regression / E2E testing · release checks.
+</table>Also: Cloudflare Workers · Pages · R2 · Queues · Playwright · browser automation · API validation · regression testing · end-to-end testing · release checks.
 AI tooling & local-model workflows
 <table>
   <tr>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/openai/412991" width="42" height="42" alt="OpenAI"/><br/><sub><b>OpenAI</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/googlegemini/8E75B2" width="42" height="42" alt="Google Gemini"/><br/><sub><b>Gemini</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/anthropic/D4A27F" width="42" height="42" alt="Anthropic"/><br/><sub><b>Anthropic</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="42" height="42" alt="GitHub Copilot"/><br/><sub><b>Copilot</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="42" height="42" alt="Ollama"/><br/><sub><b>Ollama</b></sub></td>
+    <td align="center" width="112"><img src="./assets/openai-2025.png" width="44" height="44" alt="OpenAI official mark"/><br/><sub><b>OpenAI</b></sub></td>
+    <td align="center" width="112"><img src="./assets/gemini-2025.png" width="44" height="44" alt="Google Gemini official mark"/><br/><sub><b>Gemini</b></sub></td>
+    <td align="center" width="112"><img src="./assets/anthropic.png" width="44" height="44" alt="Anthropic mark"/><br/><sub><b>Anthropic</b></sub></td>
+    <td align="center" width="112"><img src="./assets/github-copilot.png" width="44" height="44" alt="GitHub Copilot mark"/><br/><sub><b>Copilot</b></sub></td>
+    <td align="center" width="112"><img src="./assets/ollama.png" width="44" height="44" alt="Ollama mark"/><br/><sub><b>Ollama</b></sub></td>
   </tr>
-</table>Also: Llama 3.2 3B · Qwen2.5-Coder 7B · Semantic RAG · guarded tool execution · dry-run validation · human approval gates · audit trails.
-Featured products & engineering work
+</table>Also: Llama 3.2 3B · Qwen2.5-Coder 7B · Semantic RAG · structured tool calls · dry-run validation · human approval gates · traceable execution.
+
+AI provider marks are shown only to identify tools used in independent development work; no affiliation or endorsement is implied.
+Application security & architecture
+<p>
+  <img src="https://img.shields.io/badge/JWT-Authentication-111827?style=flat-square" alt="JWT authentication" />
+  <img src="https://img.shields.io/badge/RBAC-Role--based%20access-1D4ED8?style=flat-square" alt="RBAC" />
+  <img src="https://img.shields.io/badge/ABAC-Attribute--based%20access-4338CA?style=flat-square" alt="ABAC" />
+  <img src="https://img.shields.io/badge/RLS-Row--Level%20Security-0F766E?style=flat-square" alt="Row-Level Security" />
+  <img src="https://img.shields.io/badge/OAuth%202.0-Identity-64748B?style=flat-square" alt="OAuth 2.0" />
+  <img src="https://img.shields.io/badge/AES--256--GCM-Encryption-334155?style=flat-square" alt="AES-256-GCM" />
+  <img src="https://img.shields.io/badge/Multi--tenant-Isolation-6D28D9?style=flat-square" alt="Multi-tenant isolation" />
+  <img src="https://img.shields.io/badge/DPAPI-Windows%20binding-0F766E?style=flat-square" alt="Windows DPAPI" />
+</p>Featured product engineering
+01 · ResolveX — Enterprise workflow & operations platform
+A multi-tenant full-stack application bringing configurable workflows, forms, approvals, service lifecycles, APIs, automation and operational visibility into one platform.
 <table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>01 · ResolveX</h3>
-      <strong>Enterprise workflow & operations platform</strong>
-      <p>A multi-tenant full-stack platform bringing configurable workflows, forms, approvals, service lifecycles, APIs, automation and operational visibility into one application.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React%20%2B%20Vite-Frontend-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React and Vite" />
-        <img src="https://img.shields.io/badge/Node.js%20%2B%20Express-Services-339933?style=flat-square&logo=nodedotjs&logoColor=white" alt="Node and Express" />
-        <img src="https://img.shields.io/badge/PostgreSQL-Data-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
-      </p>
-      <ul>
-        <li>40 engineering phases across 56 routes and 3,483 modules.</li>
-        <li>141 database migrations, 844 tables and 5 views.</li>
-        <li>841 tables protected by PostgreSQL FORCE ROW LEVEL SECURITY.</li>
-        <li>REST APIs, webhooks, configurable forms, approvals and audit trails.</li>
-        <li>Automated evidence includes Phase 40: 107/107; Phase 39 security: 60/60; Phases 35–39 regression: 155/155.</li>
-      </ul>
-      <p><strong>Release status:</strong> Conditional Go — independent local release candidate; production deployment remains gated by owner, compliance/legal and independent acceptance sign-offs. No live enterprise-customer deployment is claimed.</p>
-      <a href="https://vilxon.com/enterprise">Explore ResolveX ↗</a>
-    </td>
-    <td width="50%" valign="top">
-      <h3>02 · VILXON</h3>
-      <strong>Technology ecosystem & product architecture</strong>
-      <p>A connected product ecosystem spanning developer utilities, API and webhook diagnostics, QR design, workflow automation, forms and templates, and filmmaking pre-production tools.</p>
-      <p>
-        <img src="https://img.shields.io/badge/React%20%2B%20Vite-Product%20UI-61DAFB?style=flat-square&logo=react&logoColor=111827" alt="React and Vite" />
-        <img src="https://img.shields.io/badge/Cloudflare-Edge%20runtime-F38020?style=flat-square&logo=cloudflare&logoColor=white" alt="Cloudflare" />
-        <img src="https://img.shields.io/badge/Supabase-PostgreSQL-3FCF8E?style=flat-square&logo=supabase&logoColor=111827" alt="Supabase" />
-      </p>
-      <ul>
-        <li>Shared identity, application and edge-runtime foundations.</li>
-        <li>Cloudflare Workers, Hono, Pages, Queues and R2 integrations.</li>
-        <li>Supabase PostgreSQL, JSONB, JWT, RBAC/ABAC and tenant isolation.</li>
-        <li>API sandboxing, webhook capture/replay and contract-focused workflows.</li>
-        <li>Razorpay integration within the platform architecture.</li>
-      </ul>
-      <a href="https://vilxon.com">Explore VILXON ↗</a>
-    </td>
+    <td align="center"><strong>40</strong><br/><sub>engineering phases</sub></td>
+    <td align="center"><strong>56</strong><br/><sub>application routes</sub></td>
+    <td align="center"><strong>3,483</strong><br/><sub>modules</sub></td>
+    <td align="center"><strong>141</strong><br/><sub>database migrations</sub></td>
   </tr>
+</table>- Application: React + Vite frontend connected to Node.js / Express services and REST APIs.
+- Data: PostgreSQL with 844 tables and 5 views; 841 tables protected by PostgreSQL FORCE ROW LEVEL SECURITY.
+- Platform capabilities: adaptive forms, conditional routing, approvals, workflow orchestration, webhooks, audit history and tenant isolation.
+- Security: JWT, RBAC / ABAC, RLS and AES-256-GCM data protection.
+- Automated evidence: Phase 40 — 107/107; Phase 39 security — 60/60; Phases 35–39 regression — 155/155; ECP-10 Batch B — 28/28.
+Release status: Conditional Go — an independently qualified local release candidate. Production deployment remains gated by owner, compliance/legal and independent acceptance sign-offs; no live enterprise-customer deployment is claimed.
+<p><a href="https://vilxon.com/enterprise">Explore ResolveX Enterprise ↗</a></p>02 · VILXON — Technology ecosystem & product architecture
+<a href="https://vilxon.com"><img align="right" src="./assets/vilxon-mark.webp" width="116" alt="VILXON logo mark" /></a>
+
+A connected software ecosystem spanning developer utilities, API and webhook diagnostics, QR design, workflow automation, forms and templates, and filmmaking pre-production tools.
+- Product areas: tools & utilities · API / Webhook Lab · QR Studio · workflow automation · forms & templates · CINEVRYN · YT-Autopilot.
+- Frontend: React, Vite, Tailwind CSS and React Router.
+- API & edge: Cloudflare Workers, Hono, REST endpoints, webhooks and Queues.
+- Data & storage: Supabase PostgreSQL, JSONB and Cloudflare R2.
+- Identity & access: JWT, RBAC / ABAC and tenant isolation.
+<p><a href="https://vilxon.com">Explore VILXON ↗</a></p>03 · YT-Autopilot — Windows desktop automation suite
+<table>
   <tr>
-    <td width="50%" valign="top">
-      <h3>03 · YT-Autopilot</h3>
-      <strong>Automated video production & publishing pipeline</strong>
-      <p>An automation system connecting topic discovery, research, script generation, narration, captioning, rendering, quality control and YouTube publishing.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Python-Orchestration-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
-        <img src="https://img.shields.io/badge/Ollama-Local%20LLM-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-        <img src="https://img.shields.io/badge/GitHub%20Actions-Automation-2088FF?style=flat-square&logo=githubactions&logoColor=white" alt="GitHub Actions" />
-        <img src="https://img.shields.io/badge/YouTube%20API-Publishing-FF0000?style=flat-square&logo=youtube&logoColor=white" alt="YouTube API" />
-      </p>
-      <ul>
-        <li>Separate Production and Local Lab environments.</li>
-        <li>OAuth 2.0 and YouTube Data API integration.</li>
-        <li>Local model workflows, narration and multilingual caption management.</li>
-        <li>Rendering, QC gates, upload idempotency and state tracking.</li>
-        <li>Scheduled GitHub Actions with duplicate-upload safeguards.</li>
-      </ul>
-      <a href="https://github.com/vishnusai-neelam/yt-autopilot">View repository ↗</a>
+    <td width="38%" valign="top">
+      <a href="https://vilxon.com/yt-autopilot"><img src="./assets/yt-autopilot-product.webp" width="100%" alt="YT-Autopilot Windows desktop product artwork" /></a>
+      <p align="center"><sub><strong>YT-Autopilot for Windows Desktops</strong></sub></p>
     </td>
-    <td width="50%" valign="top">
-      <h3>04 · VILXON Agent</h3>
-      <strong>Local-first desktop automation concept</strong>
-      <p>A planned Windows agent concept combining local language models, browser automation and transparent execution previews.</p>
-      <p>
-        <img src="https://img.shields.io/badge/Ollama-Local%20runtime-111827?style=flat-square&logo=ollama&logoColor=white" alt="Ollama" />
-        <img src="https://img.shields.io/badge/Playwright-Browser%20automation-2EAD33?style=flat-square&logo=playwright&logoColor=white" alt="Playwright" />
-      </p>
+    <td width="62%" valign="top">
+      <strong>An autonomous, local-first Python &amp; FFmpeg desktop suite</strong> for research-grounded YouTube Shorts production, English captioning and scheduled publishing to an authorised channel.
+      <br/><br/>
       <ul>
-        <li>Local-model runtime using Llama 3.2 3B.</li>
-        <li>Playwright-based browser automation direction.</li>
-        <li>Visible execution previews and user-controlled actions.</li>
+        <li>Discovers topics, researches claims and prepares scripts before production.</li>
+        <li>Builds narration, captions and vertical video with local models and media tooling.</li>
+        <li>Runs video quality checks before upload and verifies the YouTube response.</li>
+        <li>Supports scheduled publishing through the official YouTube Data API v3 and OAuth 2.0.</li>
+        <li>Keeps Production and Local Lab environments separate, with upload idempotency and state tracking.</li>
       </ul>
-      <p><strong>Status:</strong> Architecture defined; MVP planning stage.</p>
+      <p><strong>Engineering stack:</strong> Python · Ollama (Llama 3.2 3B) · Kokoro TTS · Whisper · FFmpeg · OAuth 2.0 · YouTube Data API v3 · GitHub Actions.</p>
+      <p><a href="https://vilxon.com/yt-autopilot">Official product page ↗</a> &nbsp;·&nbsp; <a href="https://github.com/vishnusai-neelam/yt-autopilot">Source repository ↗</a></p>
     </td>
   </tr>
-</table>Engineering interests
-- Frontend systems: reusable component architecture, responsive layouts, routing, forms and practical interaction design.
-- Full-stack integration: frontend-to-API contracts, validation, authentication, webhooks and service boundaries.
-- Data architecture: relational modelling, migrations, JSONB, caching and tenant-aware access policies.
-- Application security: least-privilege permissions, JWT-based identity, RBAC/ABAC, RLS and protected operations.
-- Automation & reliability: deterministic workflows, retries, timeouts, idempotency, audit trails and regression checks.
-- AI-assisted engineering: local LLM integration, retrieval workflows, tool boundaries and human-approved execution.
+</table>04 · VILXON Agent — Local-first desktop automation concept
+A planned Windows desktop agent combining local language models, Playwright browser automation, live transcription and clear, user-visible execution previews. The direction is local-first, with explicit user control over actions.
+
+Status: Architecture defined; MVP planning stage. This is a concept in development, not a released product.
+
+Exploration stack: Ollama · Llama 3.2 3B · Playwright · Windows desktop automation.
+Engineering interests
+- Frontend systems: component design, responsive interfaces, routing, accessible forms and stateful interactions.
+- Full-stack architecture: clean API boundaries, validation, auth flows, webhooks and service integration.
+- Data engineering: relational modelling, migrations, JSONB, caching, indexes and tenant-aware access.
+- Application security: least privilege, JWT, RBAC / ABAC, RLS, encrypted local state and safe release integrity.
+- Automation & reliability: deterministic workflows, retries, timeouts, idempotency, audit trails and end-to-end verification.
+- AI-assisted engineering: local LLMs, retrieval workflows, constrained tool use and human-approved execution.
 Certifications
 <p>
-  <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Fundamentals%20(AZ--900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals AZ-900" />
-  <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Database%20Administrator%20(DP--300)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Database Administrator DP-300" />
+  <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Fundamentals%20(AZ--900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Certified Azure Fundamentals AZ-900" />
+  <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Database%20Administrator%20(DP--300)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Certified Azure Database Administrator DP-300" />
 </p>Education
 B.Tech — Electronics & Communication Engineering
 Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science & Technology · 2019–2023 · CGPA 8.14
-GitHub activity
-<div align="center"><img width="49%" src="https://github-readme-stats.vercel.app/api?username=vishnusai-neelam&show_icons=true&hide_border=true&rank_icon=github&theme=tokyonight&bg_color=0D1117&title_color=79C0FF&icon_color=BC8CFF&text_color=C9D1D9" alt="GitHub profile statistics" />
-<img width="49%" src="https://streak-stats.demolab.com?user=vishnusai-neelam&theme=tokyonight&hide_border=true&background=0D1117&ring=79C0FF&fire=BC8CFF&currStreakLabel=79C0FF" alt="GitHub contribution streak" /><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vishnusai-neelam&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=BC8CFF&area=true&hide_border=true" alt="GitHub contribution activity graph" /></div><div align="center">Let's build useful software.
-Full-stack product engineering · Web applications · APIs · Automation
+<div align="center">Let's build useful software.
+Full-stack product engineering · Web applications · APIs · Data · Automation
 
 <a href="mailto:vishnusaineelam11@gmail.com">Email</a>  · 
 <a href="https://github.com/vishnusai-neelam">GitHub</a>  · 
-<a href="https://vilxon.com">Portfolio</a>
+<a href="https://vilxon.com">VILXON</a>  · 
+<a href="https://vilxon.com/yt-autopilot">YT-Autopilot</a>
 
-<sub>Designing, building, integrating and improving software—one product at a time.</sub>
-</div><!-- Footer wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07111F,100:5B4BDB" width="100%" alt="Footer banner" /><!-- Technology marks are displayed for identification; all trademarks remain with their respective owners. -->
+<sub>Independent product builder — designing, building, integrating and improving software.</sub>
+</div>
