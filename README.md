@@ -1,10 +1,21 @@
-<div align="center"><!-- Hero: one broad engineering identity, not a single-framework label. -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=VISHNU%20SAI%20NEELAM&fontSize=42&fontColor=FFFFFF&fontAlignY=37&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20PRODUCT%20ENGINEERING&descSize=15&descAlignY=61&color=0:07111F,45:123C69,100:6D28D9" width="100%" alt="Vishnu Sai Neelam — Software Engineer and Full-Stack Product Engineer" /><h2>Building products from interface to infrastructure.</h2><p>
+<div align="center">
+
+<!-- Hero: one broad engineering identity, not a single-framework label. -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=VISHNU%20SAI%20NEELAM&fontSize=42&fontColor=FFFFFF&fontAlignY=37&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20PRODUCT%20ENGINEERING&descSize=15&descAlignY=61&color=0:07111F,45:123C69,100:6D28D9" width="100%" alt="Vishnu Sai Neelam — Software Engineer and Full-Stack Product Engineer" />
+
+<h2>Building products from interface to infrastructure.</h2>
+
+<p>
   <strong>Frontend Engineering</strong>&nbsp; · &nbsp;
   <strong>Backend & APIs</strong>&nbsp; · &nbsp;
   <strong>Data & Security</strong>&nbsp; · &nbsp;
   <strong>Cloud & Automation</strong>
-</p><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&height=35&lines=React+%2B+JavaScript+interfaces+with+real+product+depth;Node.js+%2B+API+engineering+%2B+PostgreSQL+data+systems;Multi-tenant+architecture%2C+security+and+workflow+orchestration;Cloud+edge+integrations%2C+automation+and+reliable+delivery" alt="Engineering focus" />
+</p>
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&height=35&lines=React+%2B+JavaScript+interfaces+with+real+product+depth;Node.js+%2B+API+engineering+%2B+PostgreSQL+data+systems;Multi-tenant+architecture%2C+security+and+workflow+orchestration;Cloud+edge+integrations%2C+automation+and+reliable+delivery" alt="Engineering focus" />
+
+<br/>
+
 <a href="https://github.com/vishnusai-neelam">
   <img src="https://img.shields.io/badge/GitHub-vishnusai--neelam-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 </a>
@@ -13,18 +24,30 @@
 </a>
 <a href="mailto:vishnusaineelam11@gmail.com">
   <img src="https://img.shields.io/badge/Email-Contact-0A7EA4?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" />
-</a></div>About
-I'm Vishnu Sai Neelam, a software engineering and product-development enthusiast focused on building complete web applications—not just isolated UI screens.
+</a>
 
-My work moves across the product stack: React interfaces, JavaScript application logic, Node.js services, REST APIs, PostgreSQL data models, authentication and access controls, cloud-edge integrations, automated workflows, and release verification. I enjoy understanding how the pieces fit together and turning that understanding into maintainable, usable software.
-- Product engineering: Build and evolve full-stack applications from interface to data layer.
-- Frontend: Create responsive, component-driven experiences with React, JavaScript, Vite and Tailwind CSS.
-- Backend & integration: Connect applications through Node.js, Express, Hono, REST APIs, webhooks and OAuth 2.0.
-- Data & security: Work with PostgreSQL, Supabase, Redis, JSONB, JWT, RBAC/ABAC and Row-Level Security.
-- Automation & delivery: Build workflow automation, test integrations, and validate changes with Playwright, Docker and GitHub Actions.
-Technology stack
-The logo grid uses consistent 44px icon boxes and fixed-width table cells so the marks stay aligned in GitHub's README renderer. Logos are sourced from Devicon and Simple Icons; product names and trademarks belong to their respective owners.
-Frontend & application development
+</div>
+
+---
+
+## About
+
+I'm **Vishnu Sai Neelam**, a software engineering and product-development enthusiast focused on building complete web applications—not just isolated UI screens.
+
+My work moves across the product stack: **React interfaces, JavaScript application logic, Node.js services, REST APIs, PostgreSQL data models, authentication and access controls, cloud-edge integrations, automated workflows, and release verification.** I enjoy understanding how the pieces fit together and turning that understanding into maintainable, usable software.
+
+- **Product engineering:** Build and evolve full-stack applications from interface to data layer.
+- **Frontend:** Create responsive, component-driven experiences with React, JavaScript, Vite and Tailwind CSS.
+- **Backend & integration:** Connect applications through Node.js, Express, Hono, REST APIs, webhooks and OAuth 2.0.
+- **Data & security:** Work with PostgreSQL, Supabase, Redis, JSONB, JWT, RBAC/ABAC and Row-Level Security.
+- **Automation & delivery:** Build workflow automation, test integrations, and validate changes with Playwright, Docker and GitHub Actions.
+
+## Technology stack
+
+The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so the marks stay aligned in GitHub's README renderer. Logos are sourced from Devicon and Simple Icons; product names and trademarks belong to their respective owners.
+
+### Frontend & application development
+
 <table>
   <tr>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/html5/html5-original.svg" width="42" height="42" alt="HTML5"/><br/><sub><b>HTML5</b></sub></td>
@@ -34,8 +57,12 @@ Frontend & application development
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/vitejs/vitejs-original.svg" width="42" height="42" alt="Vite"/><br/><sub><b>Vite</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/tailwindcss/tailwindcss-original.svg" width="42" height="42" alt="Tailwind CSS"/><br/><sub><b>Tailwind CSS</b></sub></td>
   </tr>
-</table>Also: React Router · reusable components · responsive layouts · form validation · client-side routing · stateful UI patterns.
-Backend, APIs & integration
+</table>
+
+**Also:** React Router · reusable components · responsive layouts · form validation · client-side routing · stateful UI patterns.
+
+### Backend, APIs & integration
+
 <table>
   <tr>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
@@ -43,16 +70,24 @@ Backend, APIs & integration
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/hono/E36002" width="42" height="42" alt="Hono"/><br/><sub><b>Hono</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" width="42" height="42" alt="Python"/><br/><sub><b>Python</b></sub></td>
   </tr>
-</table>Also: REST APIs · Webhooks · OAuth 2.0 · JSON / JSONB · request validation · error handling · integration workflows.
-Databases & data engineering
+</table>
+
+**Also:** REST APIs · Webhooks · OAuth 2.0 · JSON / JSONB · request validation · error handling · integration workflows.
+
+### Databases & data engineering
+
 <table>
   <tr>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/postgresql/postgresql-original.svg" width="42" height="42" alt="PostgreSQL"/><br/><sub><b>PostgreSQL</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/supabase/3FCF8E" width="42" height="42" alt="Supabase"/><br/><sub><b>Supabase</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/redis/redis-original.svg" width="42" height="42" alt="Redis"/><br/><sub><b>Redis</b></sub></td>
   </tr>
-</table>Also: SQL · relational schema design · JSONB modelling · versioned migrations · query design · Row-Level Security.
-Security & application architecture
+</table>
+
+**Also:** SQL · relational schema design · JSONB modelling · versioned migrations · query design · Row-Level Security.
+
+### Security & application architecture
+
 <p>
   <img src="https://img.shields.io/badge/JWT-Authentication-111827?style=flat-square" alt="JWT" />
   <img src="https://img.shields.io/badge/RBAC-Role--based%20access-1D4ED8?style=flat-square" alt="RBAC" />
@@ -60,7 +95,10 @@ Security & application architecture
   <img src="https://img.shields.io/badge/RLS-Row--Level%20Security-0F766E?style=flat-square" alt="Row Level Security" />
   <img src="https://img.shields.io/badge/Multi--tenant-Isolation-6D28D9?style=flat-square" alt="Multi-tenant isolation" />
   <img src="https://img.shields.io/badge/AES--256--GCM-Data%20protection-334155?style=flat-square" alt="AES-256-GCM" />
-</p>Cloud, DevOps & quality engineering
+</p>
+
+### Cloud, DevOps & quality engineering
+
 <table>
   <tr>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/cloudflare/F38020" width="42" height="42" alt="Cloudflare"/><br/><sub><b>Cloudflare</b></sub></td>
@@ -70,8 +108,12 @@ Security & application architecture
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" width="42" height="42" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/helm/FFFFFF" width="42" height="42" alt="Helm"/><br/><sub><b>Helm</b></sub></td>
   </tr>
-</table>Also: Cloudflare Workers · Pages · R2 · Queues · Playwright · browser automation · API validation · regression / E2E testing · release checks.
-AI tooling & local-model workflows
+</table>
+
+**Also:** Cloudflare Workers · Pages · R2 · Queues · Playwright · browser automation · API validation · regression / E2E testing · release checks.
+
+### AI tooling & local-model workflows
+
 <table>
   <tr>
     <td align="center" width="112"><img src="./assets/openai-2025.png" width="42" height="42" alt="OpenAI 2025 Blossom logo"/><br/><sub><b>OpenAI</b></sub></td>
@@ -80,8 +122,14 @@ AI tooling & local-model workflows
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="42" height="42" alt="GitHub Copilot"/><br/><sub><b>Copilot</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="42" height="42" alt="Ollama"/><br/><sub><b>Ollama</b></sub></td>
   </tr>
-</table>Also: Llama 3.2 3B · Qwen2.5-Coder 7B · Semantic RAG · guarded tool execution · dry-run validation · human approval gates · audit trails.
-Featured products & engineering work
+</table>
+
+**Also:** Llama 3.2 3B · Qwen2.5-Coder 7B · Semantic RAG · guarded tool execution · dry-run validation · human approval gates · audit trails.
+
+---
+
+## Featured products & engineering work
+
 <table>
   <tr>
     <td width="50%" valign="top">
@@ -160,28 +208,60 @@ Featured products & engineering work
       <p><strong>Status:</strong> Architecture defined; MVP planning stage.</p>
     </td>
   </tr>
-</table>Engineering interests
-- Frontend systems: reusable component architecture, responsive layouts, routing, forms and practical interaction design.
-- Full-stack integration: frontend-to-API contracts, validation, authentication, webhooks and service boundaries.
-- Data architecture: relational modelling, migrations, JSONB, caching and tenant-aware access policies.
-- Application security: least-privilege permissions, JWT-based identity, RBAC/ABAC, RLS and protected operations.
-- Automation & reliability: deterministic workflows, retries, timeouts, idempotency, audit trails and regression checks.
-- AI-assisted engineering: local LLM integration, retrieval workflows, tool boundaries and human-approved execution.
-Certifications
+</table>
+
+---
+
+## Engineering interests
+
+- **Frontend systems:** reusable component architecture, responsive layouts, routing, forms and practical interaction design.
+- **Full-stack integration:** frontend-to-API contracts, validation, authentication, webhooks and service boundaries.
+- **Data architecture:** relational modelling, migrations, JSONB, caching and tenant-aware access policies.
+- **Application security:** least-privilege permissions, JWT-based identity, RBAC/ABAC, RLS and protected operations.
+- **Automation & reliability:** deterministic workflows, retries, timeouts, idempotency, audit trails and regression checks.
+- **AI-assisted engineering:** local LLM integration, retrieval workflows, tool boundaries and human-approved execution.
+
+## Certifications
+
 <p>
   <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Fundamentals%20(AZ--900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals AZ-900" />
   <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Database%20Administrator%20(DP--300)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Database Administrator DP-300" />
-</p>Education
-B.Tech — Electronics & Communication Engineering
-Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science & Technology · 2019–2023 · CGPA 8.14
-GitHub activity
-<div align="center"><img width="49%" src="https://streak-stats.demolab.com?user=vishnusai-neelam&theme=tokyonight&hide_border=true&background=0D1117&ring=79C0FF&fire=BC8CFF&currStreakLabel=79C0FF" alt="GitHub contribution streak" /><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vishnusai-neelam&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=BC8CFF&area=true&hide_border=true" alt="GitHub contribution activity graph" /></div><div align="center">Let's build useful software.
-Full-stack product engineering · Web applications · APIs · Automation
+</p>
 
-<a href="mailto:vishnusaineelam11@gmail.com">Email</a>  · 
-<a href="https://github.com/vishnusai-neelam">GitHub</a>  · 
+## Education
+
+**B.Tech — Electronics & Communication Engineering**  
+Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science & Technology · 2019–2023 · CGPA 8.14
+
+---
+
+## GitHub activity
+
+<div align="center">
+
+<img width="49%" src="https://streak-stats.demolab.com?user=vishnusai-neelam&theme=tokyonight&hide_border=true&background=0D1117&ring=79C0FF&fire=BC8CFF&currStreakLabel=79C0FF" alt="GitHub contribution streak" />
+
+<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vishnusai-neelam&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=BC8CFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+
+</div>
+
+---
+
+<div align="center">
+
+### Let's build useful software.
+
+**Full-stack product engineering · Web applications · APIs · Automation**
+
+<a href="mailto:vishnusaineelam11@gmail.com">Email</a> &nbsp;·&nbsp;
+<a href="https://github.com/vishnusai-neelam">GitHub</a> &nbsp;·&nbsp;
 <a href="https://vilxon.com">Portfolio</a>
 
 <sub>Designing, building, integrating and improving software—one product at a time.</sub>
-</div><!-- Footer wave -->
-<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07111F,100:5B4BDB" width="100%" alt="Footer banner" /><!-- Technology marks are displayed for identification; all trademarks remain with their respective owners. -->
+
+</div>
+
+<!-- Footer wave -->
+<img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07111F,100:5B4BDB" width="100%" alt="Footer banner" />
+
+<!-- Technology marks are displayed for identification; all trademarks remain with their respective owners. -->
