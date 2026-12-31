@@ -117,7 +117,7 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
 <table>
   <tr>
     <td align="center" width="112"><img src="./assets/openai-2025.png" width="42" height="42" alt="OpenAI 2025 Blossom logo"/><br/><sub><b>OpenAI</b></sub></td>
-    <td align="center" width="112"><img src="./assets/gemini-2025.png" width="42" height="42" alt="Google Gemini 2025 logo"/><br/><sub><b>Gemini</b></sub></td>
+    <td align="center" width="112"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Google_Gemini_icon_2025.svg" width="42" height="42" alt="Official Google Gemini 2025 logo"/><br/><sub><b>Gemini</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/anthropic/D4A27F" width="42" height="42" alt="Anthropic"/><br/><sub><b>Anthropic</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="42" height="42" alt="GitHub Copilot"/><br/><sub><b>Copilot</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="42" height="42" alt="Ollama"/><br/><sub><b>Ollama</b></sub></td>
@@ -133,7 +133,7 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · ResolveX</h3>
+      <h3>01 · Resolve<img src="./assets/vilxon-mark.webp" width="18" height="15" alt="X" align="absmiddle" /></h3>
       <strong>Enterprise workflow & operations platform</strong>
       <p>A multi-tenant full-stack platform bringing configurable workflows, forms, approvals, service lifecycles, APIs, automation and operational visibility into one application.</p>
       <p>
@@ -149,11 +149,10 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
         <li>Automated evidence includes Phase 40: 107/107; Phase 39 security: 60/60; Phases 35–39 regression: 155/155.</li>
       </ul>
       <p><strong>Release status:</strong> Conditional Go — independent local release candidate; production deployment remains gated by owner, compliance/legal and independent acceptance sign-offs. No live enterprise-customer deployment is claimed.</p>
-      <a href="https://vilxon.com/enterprise">Explore ResolveX ↗</a>
+      <a href="https://vilxon.com/enterprise">Explore Resolve<img src="./assets/vilxon-mark.webp" width="18" height="15" alt="X" align="absmiddle" /> ↗</a>
     </td>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://vilxon.com"><img src="./assets/vilxon-mark.webp" width="88" height="72" alt="VILXON logo" /></a></p>
-      <h3>02 · VILXON</h3>
+      <h3>02 · VIL<img src="./assets/vilxon-mark.webp" width="18" height="15" alt="X" align="absmiddle" />ON</h3>
       <strong>Technology ecosystem & product architecture</strong>
       <p>A connected product ecosystem spanning developer utilities, API and webhook diagnostics, QR design, workflow automation, forms and templates, and filmmaking pre-production tools.</p>
       <p>
@@ -168,13 +167,12 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
         <li>API sandboxing, webhook capture/replay and contract-focused workflows.</li>
         <li>Razorpay integration within the platform architecture.</li>
       </ul>
-      <a href="https://vilxon.com">Explore VILXON ↗</a>
+      <a href="https://vilxon.com">Explore VIL<img src="./assets/vilxon-mark.webp" width="18" height="15" alt="X" align="absmiddle" />ON ↗</a>
     </td>
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <p align="center"><a href="https://vilxon.com/yt-autopilot"><img src="./assets/yt-autopilot-product.webp" width="320" alt="YT-Autopilot for Windows Desktops — VILXON product page" /></a></p>
-      <h3>03 · YT-Autopilot</h3>
+      <h3><a href="https://vilxon.com/yt-autopilot"><img src="./assets/youtube.svg" width="19" height="19" alt="YouTube" align="absmiddle" /></a> 03 · YT-Autopilot</h3>
       <strong>Automated video production & publishing pipeline</strong>
       <p>An automation system connecting topic discovery, research, script generation, narration, captioning, rendering, quality control and YouTube publishing.</p>
       <p>
