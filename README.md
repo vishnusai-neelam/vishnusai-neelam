@@ -44,8 +44,6 @@ My work moves across the product stack: **React interfaces, JavaScript applicati
 
 ## Technology stack
 
-The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so the marks stay aligned in GitHub's README renderer. Logos are sourced from Devicon and Simple Icons; product names and trademarks belong to their respective owners.
-
 ### Frontend & application development
 
 <table>
