@@ -140,13 +140,12 @@ My work moves across the product stack: **React interfaces, JavaScript applicati
         <img src="https://img.shields.io/badge/PostgreSQL-Data-4169E1?style=flat-square&logo=postgresql&logoColor=white" alt="PostgreSQL" />
       </p>
       <ul>
-        <li>40 engineering phases across 56 routes and 3,483 modules.</li>
-        <li>141 database migrations, 844 tables and 5 views.</li>
-        <li>841 tables protected by PostgreSQL FORCE ROW LEVEL SECURITY.</li>
-        <li>REST APIs, webhooks, configurable forms, approvals and audit trails.</li>
-        <li>Automated evidence includes Phase 40: 107/107; Phase 39 security: 60/60; Phases 35–39 regression: 155/155.</li>
+        <li><strong>18 product modules</strong> across <strong>7 release profiles</strong>, <strong>278 pages</strong>, and <strong>200 UI / 88 API routes</strong>.</li>
+        <li><strong>1,067 database tables</strong> across <strong>175 migrations</strong> and 65 modular SQL bundles.</li>
+        <li>Covers ITSM, CMDB, finance, governance and operations with dynamic forms, workflows and approvals.</li>
+        <li>Multi-tenant security with JWT auth, RBAC/ABAC, Row-Level Security and verified packaging.</li>
       </ul>
-      <p><strong>Release status:</strong> Conditional Go — independent local release candidate; production deployment remains gated by owner, compliance/legal and independent acceptance sign-offs. No live enterprise-customer deployment is claimed.</p>
+      <p><strong>Next:</strong> App Engine (dynamic forms, workflow runtime and design system are ready) followed by final end-to-end verification and deployment readiness checks.</p>
       <a href="https://vilxon.com/enterprise">Explore ResolveX ↗</a>
     </td>
     <td width="50%" valign="top">
