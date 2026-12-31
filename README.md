@@ -1,6 +1,5 @@
 <div align="center">
 
-<!-- Hero: one broad engineering identity, not a single-framework label. -->
 <img src="https://capsule-render.vercel.app/api?type=waving&height=230&section=header&text=VISHNU%20SAI%20NEELAM&fontSize=42&fontColor=FFFFFF&fontAlignY=37&desc=SOFTWARE%20ENGINEER%20%7C%20FULL-STACK%20PRODUCT%20ENGINEERING&descSize=15&descAlignY=61&color=0:07111F,45:123C69,100:6D28D9" width="100%" alt="Vishnu Sai Neelam — Software Engineer and Full-Stack Product Engineer" />
 
 <h2>Building products from interface to infrastructure.</h2>
@@ -12,13 +11,10 @@
   <strong>Cloud & Automation</strong>
 </p>
 
-<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&height=35&lines=React+%2B+JavaScript+interfaces+with+real+product+depth;Node.js+%2B+API+engineering+%2B+PostgreSQL+data+systems;Multi-tenant+architecture%2C+security+and+workflow+orchestration;Cloud+edge+integrations%2C+automation+and+reliable+delivery" alt="Engineering focus" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&height=35&lines=React+%2B+JavaScript+interfaces+with+real+product+depth;Node.js+%2B+API+engineering+%2B+PostgreSQL+data+systems;Multi-tenant+architecture%2C+security+and+workflow+orchestration;Cloud+edge+integrations%2C+automation+and+reliable+delivery" /><source media="(prefers-color-scheme: light)" srcset="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=0969DA&center=true&vCenter=true&width=900&height=35&lines=React+%2B+JavaScript+interfaces+with+real+product+depth;Node.js+%2B+API+engineering+%2B+PostgreSQL+data+systems;Multi-tenant+architecture%2C+security+and+workflow+orchestration;Cloud+edge+integrations%2C+automation+and+reliable+delivery" /><img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=17&pause=1200&color=58A6FF&center=true&vCenter=true&width=900&height=35&lines=React+%2B+JavaScript+interfaces+with+real+product+depth;Node.js+%2B+API+engineering+%2B+PostgreSQL+data+systems;Multi-tenant+architecture%2C+security+and+workflow+orchestration;Cloud+edge+integrations%2C+automation+and+reliable+delivery" alt="Engineering focus" /></picture>
 
 <br/>
 
-<a href="https://github.com/vishnusai-neelam">
-  <img src="https://img.shields.io/badge/GitHub-vishnusai--neelam-161B22?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-</a>
 <a href="https://vilxon.com">
   <img src="https://img.shields.io/badge/Portfolio-VILXON-5B4BDB?style=for-the-badge&logo=googlechrome&logoColor=white" alt="VILXON portfolio" />
 </a>
@@ -64,7 +60,7 @@ My work moves across the product stack: **React interfaces, JavaScript applicati
 <table>
   <tr>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/nodejs/nodejs-original.svg" width="42" height="42" alt="Node.js"/><br/><sub><b>Node.js</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/express/FFFFFF" width="42" height="42" alt="Express"/><br/><sub><b>Express</b></sub></td>
+    <td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/express/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/express/000000" /><img src="https://cdn.simpleicons.org/express/FFFFFF" width="42" height="42" alt="Express" /></picture><br/><sub><b>Express</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/hono/E36002" width="42" height="42" alt="Hono"/><br/><sub><b>Hono</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/python/python-original.svg" width="42" height="42" alt="Python"/><br/><sub><b>Python</b></sub></td>
   </tr>
@@ -82,7 +78,7 @@ My work moves across the product stack: **React interfaces, JavaScript applicati
   </tr>
 </table>
 
-**Also:** SQL · relational schema design · JSONB modelling · versioned migrations · query design · Row-Level Security.
+**Also:** SQL · relational schema design · JSONB modeling · versioned migrations · query design · Row-Level Security.
 
 ### Security & application architecture
 
@@ -101,10 +97,10 @@ My work moves across the product stack: **React interfaces, JavaScript applicati
   <tr>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/cloudflare/F38020" width="42" height="42" alt="Cloudflare"/><br/><sub><b>Cloudflare</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/git/git-original.svg" width="42" height="42" alt="Git"/><br/><sub><b>Git</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" height="42" alt="GitHub"/><br/><sub><b>GitHub</b></sub></td>
+    <td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/github/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/github/181717" /><img src="https://cdn.simpleicons.org/github/FFFFFF" width="42" height="42" alt="GitHub" /></picture><br/><sub><b>GitHub</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/githubactions/2088FF" width="42" height="42" alt="GitHub Actions"/><br/><sub><b>Actions</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.jsdelivr.net/gh/devicons/devicon@v2.18.0/icons/docker/docker-original.svg" width="42" height="42" alt="Docker"/><br/><sub><b>Docker</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/helm/FFFFFF" width="42" height="42" alt="Helm"/><br/><sub><b>Helm</b></sub></td>
+    <td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/helm/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/helm/0F1689" /><img src="https://cdn.simpleicons.org/helm/FFFFFF" width="42" height="42" alt="Helm" /></picture><br/><sub><b>Helm</b></sub></td>
   </tr>
 </table>
 
@@ -114,11 +110,11 @@ My work moves across the product stack: **React interfaces, JavaScript applicati
 
 <table>
   <tr>
-    <td align="center" width="112"><img src="./assets/openai-2025.png" width="42" height="42" alt="OpenAI 2025 Blossom logo"/><br/><sub><b>OpenAI</b></sub></td>
-    <td align="center" width="112"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Google_Gemini_icon_2025.svg" width="34" height="34" alt="Official Google Gemini 2025 logo"/><br/><sub><b>Gemini</b></sub></td>
+    <td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="./assets/openai-2025.png" /><source media="(prefers-color-scheme: light)" srcset="./assets/openai-2025-light.png" /><img src="./assets/openai-2025.png" width="42" height="42" alt="OpenAI" /></picture><br/><sub><b>OpenAI</b></sub></td>
+    <td align="center" width="112"><img src="https://upload.wikimedia.org/wikipedia/commons/1/1d/Google_Gemini_icon_2025.svg" width="42" height="42" alt="Gemini"/><br/><sub><b>Gemini</b></sub></td>
     <td align="center" width="112"><img src="https://cdn.simpleicons.org/anthropic/D4A27F" width="42" height="42" alt="Anthropic"/><br/><sub><b>Anthropic</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="42" height="42" alt="GitHub Copilot"/><br/><sub><b>Copilot</b></sub></td>
-    <td align="center" width="112"><img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="42" height="42" alt="Ollama"/><br/><sub><b>Ollama</b></sub></td>
+    <td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/githubcopilot/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/githubcopilot/181717" /><img src="https://cdn.simpleicons.org/githubcopilot/FFFFFF" width="42" height="42" alt="GitHub Copilot" /></picture><br/><sub><b>Copilot</b></sub></td>
+    <td align="center" width="112"><picture><source media="(prefers-color-scheme: dark)" srcset="https://cdn.simpleicons.org/ollama/FFFFFF" /><source media="(prefers-color-scheme: light)" srcset="https://cdn.simpleicons.org/ollama/000000" /><img src="https://cdn.simpleicons.org/ollama/FFFFFF" width="42" height="42" alt="Ollama" /></picture><br/><sub><b>Ollama</b></sub></td>
   </tr>
 </table>
 
@@ -185,7 +181,7 @@ My work moves across the product stack: **React interfaces, JavaScript applicati
         <li>Rendering, QC gates, upload idempotency and state tracking.</li>
         <li>Scheduled GitHub Actions with duplicate-upload safeguards.</li>
       </ul>
-      <a href="https://github.com/vishnusai-neelam/yt-autopilot">View repository ↗</a> &nbsp;·&nbsp; <a href="https://vilxon.com/yt-autopilot">Product page ↗</a>
+      <a href="https://vilxon.com/yt-autopilot">Explore YT-Autopilot ↗</a>
     </td>
     <td width="50%" valign="top">
       <h3>04 · VILXON Agent</h3>
@@ -211,7 +207,7 @@ My work moves across the product stack: **React interfaces, JavaScript applicati
 
 - **Frontend systems:** reusable component architecture, responsive layouts, routing, forms and practical interaction design.
 - **Full-stack integration:** frontend-to-API contracts, validation, authentication, webhooks and service boundaries.
-- **Data architecture:** relational modelling, migrations, JSONB, caching and tenant-aware access policies.
+- **Data architecture:** relational modeling, migrations, JSONB, caching and tenant-aware access policies.
 - **Application security:** least-privilege permissions, JWT-based identity, RBAC/ABAC, RLS and protected operations.
 - **Automation & reliability:** deterministic workflows, retries, timeouts, idempotency, audit trails and regression checks.
 - **AI-assisted engineering:** local LLM integration, retrieval workflows, tool boundaries and human-approved execution.
@@ -220,13 +216,13 @@ My work moves across the product stack: **React interfaces, JavaScript applicati
 
 <p>
   <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Fundamentals%20(AZ--900)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Fundamentals AZ-900" />
-  <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Database%20Administrator%20(DP--300)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Database Administrator DP-300" />
+  <img src="https://img.shields.io/badge/Microsoft%20Certified-Azure%20Database%20Administrator%20Associate%20(DP--300)-0078D4?style=for-the-badge&logo=microsoftazure&logoColor=white" alt="Microsoft Azure Database Administrator Associate DP-300" />
 </p>
 
 ## Education
 
 **B.Tech — Electronics & Communication Engineering**  
-Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science & Technology · 2019–2023 · CGPA 8.14
+Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science & Technology · Jul 2019 – Jun 2023 · CGPA 8.14
 
 ---
 
@@ -234,9 +230,9 @@ Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science & Technology · 2019
 
 <div align="center">
 
-<img width="49%" src="https://streak-stats.demolab.com?user=vishnusai-neelam&theme=tokyonight&hide_border=true&background=0D1117&ring=79C0FF&fire=BC8CFF&currStreakLabel=79C0FF" alt="GitHub contribution streak" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://streak-stats.demolab.com?user=vishnusai-neelam&theme=tokyonight&hide_border=true&background=0D1117&ring=79C0FF&fire=BC8CFF&currStreakLabel=79C0FF" /><source media="(prefers-color-scheme: light)" srcset="https://streak-stats.demolab.com?user=vishnusai-neelam&theme=default&hide_border=true&background=FFFFFF&ring=0969DA&fire=8250DF&currStreakLabel=0969DA&currStreakNum=1F2328&sideNums=1F2328&sideLabels=57606A&dates=57606A" /><img width="49%" src="https://streak-stats.demolab.com?user=vishnusai-neelam&theme=tokyonight&hide_border=true&background=0D1117&ring=79C0FF&fire=BC8CFF&currStreakLabel=79C0FF" alt="GitHub contribution streak" /></picture>
 
-<img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vishnusai-neelam&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=BC8CFF&area=true&hide_border=true" alt="GitHub contribution activity graph" />
+<picture><source media="(prefers-color-scheme: dark)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vishnusai-neelam&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=BC8CFF&area=true&hide_border=true" /><source media="(prefers-color-scheme: light)" srcset="https://github-readme-activity-graph.vercel.app/graph?username=vishnusai-neelam&bg_color=FFFFFF&color=1F2328&line=0969DA&point=8250DF&area=true&hide_border=true" /><img width="100%" src="https://github-readme-activity-graph.vercel.app/graph?username=vishnusai-neelam&bg_color=0D1117&color=C9D1D9&line=58A6FF&point=BC8CFF&area=true&hide_border=true" alt="GitHub contribution activity graph" /></picture>
 
 </div>
 
@@ -256,7 +252,4 @@ Vel Tech Rangarajan Dr. Sagunthala R&D Institute of Science & Technology · 2019
 
 </div>
 
-<!-- Footer wave -->
 <img src="https://capsule-render.vercel.app/api?type=waving&height=110&section=footer&color=0:07111F,100:5B4BDB" width="100%" alt="Footer banner" />
-
-<!-- Technology marks are displayed for identification; all trademarks remain with their respective owners. -->
