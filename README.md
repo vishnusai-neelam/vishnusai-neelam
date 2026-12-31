@@ -133,7 +133,7 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
 <table>
   <tr>
     <td width="50%" valign="top">
-      <h3>01 · Resolve<img src="./assets/vilxon-mark.webp" width="16" height="16" alt="X" align="absmiddle" /></h3>
+      <h3>01 · Resolve&#8201;<img src="./assets/vilxon-mark.webp" width="20" height="16" alt="X" align="middle" /></h3>
       <strong>Enterprise workflow & operations platform</strong>
       <p>A multi-tenant full-stack platform bringing configurable workflows, forms, approvals, service lifecycles, APIs, automation and operational visibility into one application.</p>
       <p>
@@ -152,7 +152,7 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
       <a href="https://vilxon.com/enterprise">Explore ResolveX ↗</a>
     </td>
     <td width="50%" valign="top">
-      <h3>02 · VIL<img src="./assets/vilxon-mark.webp" width="16" height="16" alt="X" align="absmiddle" />ON</h3>
+      <h3>02 · VIL&#8201;<img src="./assets/vilxon-mark.webp" width="20" height="16" alt="X" align="middle" />&#8201;ON</h3>
       <strong>Technology ecosystem & product architecture</strong>
       <p>A connected product ecosystem spanning developer utilities, API and webhook diagnostics, QR design, workflow automation, forms and templates, and filmmaking pre-production tools.</p>
       <p>
@@ -172,7 +172,7 @@ The logo grid uses **consistent 44px icon boxes and fixed-width table cells** so
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <h3>03 · YT-Autopilot <a href="https://vilxon.com/yt-autopilot"><img src="./assets/youtube.svg" width="16" height="16" alt="YouTube" align="absmiddle" /></a></h3>
+      <h3>03 · YT-Autopilot&#8201;&#8201;<a href="https://vilxon.com/yt-autopilot"><img src="./assets/youtube.svg" width="20" height="20" alt="YouTube" align="middle" /></a></h3>
       <strong>Automated video production & publishing pipeline</strong>
       <p>An automation system connecting topic discovery, research, script generation, narration, captioning, rendering, quality control and YouTube publishing.</p>
       <p>
